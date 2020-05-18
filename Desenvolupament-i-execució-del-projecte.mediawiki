@@ -1,0 +1,7 @@
+__TOC__
+
+== Planificació de les activitats de desenvolupament i integració de sistema ==
+
+== Desenvolupament ==
+
+== Documentació tècnica del programari ==
