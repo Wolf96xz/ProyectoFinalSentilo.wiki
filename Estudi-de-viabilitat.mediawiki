@@ -1,0 +1,24 @@
+__TOC__
+
+== Establiment de l’abast del sistema. == 
+
+He escollit les següents quatre tecnologies per realitzar el meu projecte: Sentilo, node-red, influxdb i Grafana. Tots tres són de llicència lliure i estan a l'abast de tothom per realitzar projectes amb una naturalesa semblant a la meva.
+
+'''Sentilo:''' És una plataforma open-source de sensors especialitzat per les Smart City de qualsevol ciutat, utilitzat pels ajuntaments per monitorar tota mena de sensors ubicats per tot arreu.
+
+'''Node-red:''' Node-RED és una eina de programació per connectar dispositius de maquinari, API i serveis en línia de maneres noves i interessants.
+
+'''InfluxDB:''' Està escrit en Go i optimitzat per a l'emmagatzematge ràpid i d'alta recuperació de dades de sèries horàries en camps com el control de les operacions, les mètriques de l'aplicació, les dades del sensor d'Internet de les coses i les analítiques en temps real.
+
+'''Grafana:''' Software lliure utilitzat per visualització de dades i dades mètriques. Creació de gràfiques amb diverses fonts de dades, com InfluxDB o Graphite.
+
+== Estudi de la situació actual. ==
+
+== Definició dels requisits del sistema ==
+
+== Estudi de les alternatives de solució ==
+
+== Valoració de les alternatives ==
+
+== Selecció de la solució ==
+
