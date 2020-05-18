@@ -1,0 +1,10 @@
+__TOC__
+
+== Formació ==
+
+== Implantació del sistema i proves ==
+
+== Nivell de serveis ==
+
+== Aceptació del sistema ==
+
