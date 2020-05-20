@@ -60,6 +60,7 @@ Hi ha moltes altres alternatives que es podrien usar per a la realització d'aqu
   - SQLite.
   - MySQL.
   - PostgreSQL.
+  - InfluxDB.
 
 - Navegadors que funcionen amb Grafana:
 
