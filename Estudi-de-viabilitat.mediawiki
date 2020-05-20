@@ -78,6 +78,10 @@ Hi ha moltes altres alternatives que es podrien usar per a la realització d'aqu
 
 [https://nodered.org/docs/getting-started/local Node-red]
 
+[https://docs.influxdata.com/influxdb/v1.8/guides/hardware_sizing/ Hardware InfluxDB]
+
+[https://docs.influxdata.com/enterprise_influxdb/v1.8/introduction/installation_requirements/ Requeriments instal·lació InfluxDB]
+
 == Estudi de les alternatives de solució ==
 
 '''Alternatives que he trobat a node-red:'''
