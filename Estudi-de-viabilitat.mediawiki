@@ -2,7 +2,7 @@ __TOC__
 
 == Establiment de l’abast del sistema. == 
 
-He escollit les següents quatre tecnologies per realitzar el meu projecte: Sentilo, node-red, influxdb i Grafana. Tots tres són de llicència lliure i estan a l'abast de tothom per realitzar projectes amb una naturalesa semblant a la meva.
+He escollit les següents quatre tecnologies per realitzar el meu projecte: Sentilo, node-red, influxdb i Grafana. Tots quatre són de llicència lliure i estan a l'abast de tothom per realitzar projectes amb una naturalesa semblant a la meva.
 
 '''Sentilo:''' És una plataforma open-source de sensors especialitzat per les Smart City de qualsevol ciutat, utilitzat pels ajuntaments per monitorar tota mena de sensors ubicats per tot arreu.
 
