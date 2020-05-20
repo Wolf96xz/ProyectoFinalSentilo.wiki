@@ -80,6 +80,43 @@ Hi ha moltes altres alternatives que es podrien usar per a la realització d'aqu
 
 == Estudi de les alternatives de solució ==
 
+'''Alternatives que he trobat a node-red:'''
+
+- Visuino:  
+
+Està pensat per a desenvolupadors de maquinari que no tenen molt coneixement del desenvolupament de programari i prefereixen utilitzar un llenguatge de programació visual. Un entorn de programació visual que us permet programar el maquinari Arduino. Actualment admet els chipset oficials Arduino, Teensy, Femto IO, ESP8266, ESP32, Controllino, Goldilocks Analogue, FreeSoC2, chipKIT, micro: bit, Maple Mini i nombrosos clons d'Arduino, tot i que no es limita només al seu suport i sol·licituds. És compatible amb el suport de nou maquinari.
+
+- Wia:
+
+Wia és una plataforma en núvol que simplifica el desenvolupament d'aplicacions IoT connectant dispositius IoT junts i amb serveis externs. Mitjançant Flow Studio, és possible connectar plaques de desenvolupament IoT, dispositius IoT i sensors i serveis externs.
+
+- Embrio:
+
+Està dissenyat per a Arduino i suporta diferents sistemes operatius com Windows, OS X i Linux. Embrio és una eina arrossegable que fa servir un enfocament diferent per programar Arduino visualment. Embrio és un entorn diferent de programació visual que no intenta imitar la programació tradicional, sinó que creeu el vostre programa amb diversos "agents" que cadascun tenen un treball i funcionen alhora en paral·lel. Els agents s'uneixen entre si, activant i suprimint altres agents similars a les neurones d'un cervell.
+
+'''Alternatives a Grafana:'''
+
+- Chronograf:
+
+Desenvolupat per InfluxData durant molts anys, Chronograf és una alternativa sòlida a Grafana a l'hora de visualitzar i explorar dades de fonts de dades InfluxDB.
+El Chronograf exposa panells similars, però hi ha una diferència important amb Grafana: Chronograf realment es centra en explorar, consultar i visualitzar dades mitjançant InfluxQL i el llenguatge Flux.
+
+- Netdata:
+
+Netdata és una eina que rastreja el rendiment i controla la salut per a un ampli panell de sistemes i aplicacions. NetData està basat en la configuració i s'executa com un daemon a la màquina objectiu.
+A més, Netdata està basat en complements. Quan definiu el dimoni, podeu triar un panell de complements interns o externs.
+
+'''Alternatives InfluxDB:'''
+
+- MongoDB:
+
+MongoDB és una base de dades orientada a documents. Això vol dir que en lloc de guardar les dades en registres, guarda les dades en documents. Aquests documents són emmagatzemats en BSON, que és una representació binària de JSON. Una de les diferències més importants pel que fa a les bases de dades relacionals, és que no cal seguir un esquema. Els documents d'una mateixa col·lecció - concepte similar a una taula d'una base de dades relacional -, poden tenir esquemes diferents.
+
+- MySQL:
+
+- PostgresSQL:
+
+
 == Valoració de les alternatives ==
 
 == Selecció de la solució ==
