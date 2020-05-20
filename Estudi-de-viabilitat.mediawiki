@@ -69,6 +69,14 @@ Hi ha moltes altres alternatives que es podrien usar per a la realització d'aqu
   - Microsoft Edge.
   - Internet Explorer 11 només és totalment compatible amb les versions de Grafana anteriors a la v6.0
 
+'''Fonts de recerca''':
+
+[https://grafana.com/docs/grafana/latest/installation/requirements/ Requisits Grafana]
+
+[https://sentilo.readthedocs.io/en/latest/setup.html Sentilo]
+
+[https://nodered.org/docs/getting-started/local Node-red]
+
 == Estudi de les alternatives de solució ==
 
 == Valoració de les alternatives ==
