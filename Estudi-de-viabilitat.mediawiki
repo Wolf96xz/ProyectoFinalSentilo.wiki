@@ -14,7 +14,60 @@ He escollit les següents quatre tecnologies per realitzar el meu projecte: Sent
 
 == Estudi de la situació actual. ==
 
+La situació actual i el motiu pel qual he triat realitzar aquest projecte és poder millorar el mètode de visualització de les dades de la plataforma Sentilo. El petit estudi que he realitzat poc abans de començar aquest projecte així me l'ha transmès.
+
+També haig de comentar que la idea d'aquest projecte ve en part per una proposta del meu professor ponent, perquè buscava realitzar un projecte amb utilització real.
+
+He considerat oportú utilitzar les eines que he esmentat en el punt anterior perquè són de relatiu fàcil ús i també senzilles de comprendre per a l'usuari mitjà.
+
+En termes de viabilitat considero que aquesta és la millor opció per a construir el nucli del projecte, tenint en compte el temps i els mitjans dels quals disposo en aquests temps tan excepcionals.
+
+Hi ha moltes altres alternatives que es podrien usar per a la realització d'aquest projecte, que en algun moment m'he plantejat utilitzar. No obstant això, he optat per aquesta opció també perquè els seus components són de programari lliure, una raó de pes que va inclinar bastant la balança a favor seu.
+
 == Definició dels requisits del sistema ==
+
+'''Requisits Node-red:'''
+
+  - S'ha de tenir una instal·lació prèvia d'una versió sostinguda de Node.js.
+
+'''*Pre-requisits Sentilo''':
+
+  - JDK 1.8.x +
+
+  - Maven 3 +
+
+  - Que els executables de Java SDK i Maven són accessibles per ser utilitzats en el PATH.
+
+  - Git (opcional).
+
+*Aquests requisits només són necessaris si volem muntar un servei Sentilo al nostre entorn, en el meu cas utilitzo un Sentilo amb dades reals provenen del Ajuntament de Rubí, pel que no m'ha fet falta realitzar una instal·lació com a tal d'aquest servei. Per a les proves prèvies d'aquest projecte, el Sentilo en qüestió es trobava allotjat en una màquina virtual.
+
+'''Requisits Grafana:'''
+
+- Un dels següents SO: 
+
+   - Debian / Ubuntu
+   - Linux basats en RPM (CentOS, Fedora, OpenSuse, RedHat)
+   - macOS
+   - Windows
+
+- Hardware:
+  - RAM: 256 MB.
+  - CPU: 1 nucli minim (però algunes funcionalitats de Grafana requeriran que tinguis més d'un nucli de CPU).
+
+- Bases de dades sostingudes:
+
+  - SQLite.
+  - MySQL.
+  - PostgreSQL.
+
+- Navegadors que funcionen amb Grafana:
+
+  - Chrome/Chromium.
+  - Firefox.
+  - Safari
+  - Microsoft Edge.
+  - Internet Explorer 11 només és totalment compatible amb les versions de Grafana anteriors a la v6.0
 
 == Estudi de les alternatives de solució ==
 
