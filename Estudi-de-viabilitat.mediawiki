@@ -116,12 +116,19 @@ A més, Netdata està basat en complements. Quan definiu el dimoni, podeu triar 
 
 MongoDB és una base de dades orientada a documents. Això vol dir que en lloc de guardar les dades en registres, guarda les dades en documents. Aquests documents són emmagatzemats en BSON, que és una representació binària de JSON. Una de les diferències més importants pel que fa a les bases de dades relacionals, és que no cal seguir un esquema. Els documents d'una mateixa col·lecció - concepte similar a una taula d'una base de dades relacional -, poden tenir esquemes diferents.
 
-- MySQL:
+- MySQL
 
-- PostgresSQL:
+- PostgresSQL
 
 
 == Valoració de les alternatives ==
 
-== Selecció de la solució ==
+Després de realitzar un petit estudi sobre cadascuna de les alternatives que descric en el punt anterior, he arribat a la conclusió que perfectament podrien reemplaçar les finalment escollides per a la realització del projecte.
 
+Totes tenen pros i contres en si mateixes, i unes capacitats que no són gens menyspreables. Però a diferència de les escollides, no he treballat en profunditat en elles, llevat d'algunes excepcions com MySql, per tant vaig considerar que el temps que hagués hagut d'invertir en el seu aprenentatge, hagués alentit el progrés de desenvolupament del projecte i alterat la seva planificació per complet.
+
+
+== Selecció de la solució ==
+He escollit aquestes eines perquè són les que més hem utilitzat a classe amb el meu professor ponent Jordi Binefa. Per tant, les conec amb més profunditat i és més fàcil per a mi a l'hora de desenvolupar aquest projecte. També és cert que en estudiar les alternatives que he enumerat en el punt anterior, he de comentar que cadascuna d'elles posseeix virtuts a tenir en compte.
+
+No obstant això, pel temps que disposava per a realitzar aquesta tasca i altres motius diversos em vaig enfocar en treballar amb les eines descrites en el primer punt d'aquesta pàgina.
