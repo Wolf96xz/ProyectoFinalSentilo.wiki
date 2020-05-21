@@ -1,7 +1,11 @@
 __TOC__
 
 == Planificació de les activitats de desenvolupament i integració de sistema ==
+Mover Gantt aquí. 
 
 == Desenvolupament ==
 
+Video aquí. 
+
 == Documentació tècnica del programari ==
+A ver de donde saco documentacion. 
