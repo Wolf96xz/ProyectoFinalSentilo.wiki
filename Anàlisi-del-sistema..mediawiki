@@ -3,6 +3,13 @@ __TOC__
 
 == Definició del sistema ==
 
+El sistema es compon de quatre components per a poder funcionar: 
+  - Node-red
+  - Grafana
+  - Sentilo
+  - InfluxDB
+
+
 == Establiment de requisits ==
 
 == Definició d’interfícies d’usuari ==
