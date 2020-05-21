@@ -11,10 +11,12 @@ El sistema es compon de quatre components per a poder funcionar:
 
 
 == Establiment de requisits ==
+Requisitos aquí. 
 
 == Definició d’interfícies d’usuari ==
+Ni zorra de que interficies voy a poner 
 
 == Especificació del pla de proves ==
-
+Pruebas que hice durante el desarrollo con las bd y demás en el node-red 
 
 
