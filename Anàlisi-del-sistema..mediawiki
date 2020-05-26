@@ -11,10 +11,52 @@ El sistema es compon de quatre components per a poder funcionar:
 
 
 == Establiment de requisits ==
-Requisitos aquí. 
+Aquests requisits ja estan coberts en el punt 1.3 d'estudi de viabilitat d'acord amb el que el client podria requerir.
+
+[https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Estudi-de-viabilitat#Definici_dels_requisits_del_sistema Requisits]
+
+
 
 == Definició d’interfícies d’usuari ==
-Ni zorra de que interficies voy a poner 
+
+La meva interfície per a l'usuari està elaborada al dashboard de Node-xarxa, una eina molt útil que em permet donar-li visibilitat de forma gràfica al nucli del meu projecte. També vaig tenir en compte una altra classe d'eines per crear aquesta interfície, com les Qt i altres, però a la fi em vaig decantar per aquesta opció perquè és que millor s'acoblava a les meves necessitats.
+
+Imatge que mostra la interfície gràfica que ara mateix es troba operativa per al client final:
+
+
+[[https://i.imgur.com/P5qI0yc.png|500px]]
+
+
+Imatge dels nodes que permeten introduir les dades a la base de dades amb l'interfície gràfica:
+
+
+
+
+[[https://i.imgur.com/CU7cSMU.png|500px]]
+
+* Node "Interfaz cliente":
+
+[[https://i.imgur.com/AeJguD7.png|500px]]
+
+**'''Funció:''' Generar un formulari amb diversos camps i poder així donar-li una forma a l'usuari de poder introduir les dades del sensor que vulgui visualitzar a la gràfica corresponent.
+
+* Node "Build query":
+
+[[https://i.imgur.com/xjXZzrD.png|500px]]
+
+** '''Funció:''' Construeix la query per rebre les mesures provinents del sensor escollit per l'usuari, utilitzant les dades que ha introduït en l'anterior formulari.
+
+** Imatge on es mostra el contingut de aquest node:
+
+[[https://i.imgur.com/koHfWnX.png|center]]
+
+Nodes que construeixen la gràfica incrustada de Grafana:
+
+[[https://i.imgur.com/bu1NIaU.png|500px]]
+
+[https://flows.nodered.org/flow/8e96b8630c4edc866aa0459354033c9b Pàgina font d'on he tret aquests nodes]
+
+
 
 == Especificació del pla de proves ==
 Pruebas que hice durante el desarrollo con las bd y demás en el node-red 
