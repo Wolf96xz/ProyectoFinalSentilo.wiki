@@ -1,6 +1,6 @@
 | Tabla de continguts     |
 | ------------------ |
-[2.1 Definició del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#Definici_del_sistema)
+[2.1 Definició del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#definici%C3%B3-del-sistema)
 | [2.2 Establiment de requisits](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#Establiment_de_requisits)
 
 ## Definició del sistema 
