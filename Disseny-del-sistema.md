@@ -9,6 +9,8 @@
 
 ### Definició de nivells d’arquitectura del sistema 
 
+**Definició de la meva arquitectura:** En aquest apartat mostraré les arquitectures dels components per separat i finalment l'arquitectura del meu projecte en si, a través d'un esquema simple.
+
 * Imatge que mostra l'arquitectura de la qual disposa la plataforma Sentilo:
 
 <p align="center">
