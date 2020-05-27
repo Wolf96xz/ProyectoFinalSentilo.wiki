@@ -1,9 +1,8 @@
 | Taula de continguts     |
 | ------------------ |
-[2.1 Definició del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#definici%C3%B3-del-sistema)
-| [2.2 Establiment de requisits](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#establiment-de-requisits)
-| [2.3 Definició d’interfícies d’usuari](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#definici%C3%B3-dinterf%C3%ADcies-dusuari)
-| [2.4 Especificació del pla de proves](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#especificaci%C3%B3-del-pla-de-proves)
+[3.1 Arquitectura del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#arquitectura-del-sistema)
+| [3.2 Revisió de casos d’ús](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#revisi%C3%B3-de-casos-d%C3%BAs)
+| [3.3 Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#persist%C3%A8ncia-de-dades-xml--an%C3%A0lisi-i-disseny-de-bases-de-dades--orm)
 
 
 ## Arquitectura del sistema 
