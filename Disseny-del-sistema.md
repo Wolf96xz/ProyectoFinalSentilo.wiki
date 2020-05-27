@@ -9,6 +9,24 @@
 
 ### Definició de nivells d’arquitectura del sistema 
 
+* Imatge que mostra l'arquitectura de la qual disposa la plataforma Sentilo:
+
+<p align="center">
+  <img width="500" height="375" src="https://sentilo.readthedocs.io/en/latest/_images/arch1.jpg">
+</p>
+
+* Arquitectura Influx-DB:
+
+<p align="center">
+  <img width="500" height="375" src="https://docs.openstack.org/developer/performance-docs/_images/influxdb-relay.png">
+</p>
+
+* La arquitectura del meu projecte:
+
+<p align="center">
+  <img width="700" height="472" src="https://i.imgur.com/axazrbQ.png">
+</p>
+
 ### Especificació d’estàndards, normes de disseny i construcció 
 
 ### Identificació de subsistemes 
