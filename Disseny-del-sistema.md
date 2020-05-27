@@ -24,7 +24,7 @@
 * La arquitectura del meu projecte:
 
 <p align="center">
-  <img width="700" height="472" src="https://i.imgur.com/luEUW3i.png">
+  <img width="575" height="388" src="https://i.imgur.com/luEUW3i.png">
 </p>
 
 ### Especificació d’estàndards, normes de disseny i construcció 
