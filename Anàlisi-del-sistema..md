@@ -18,7 +18,8 @@ El sistema es compon de quatre components per a poder funcionar:
 
 Aquests requisits ja estan coberts en el punt 1.3 d'estudi de viabilitat d'acord amb el que el client podria requerir.
 
-[https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Estudi-de-viabilitat#Definici_dels_requisits_del_sistema Requisits]
+[Requisits](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Estudi-de-viabilitat#Definici_dels_requisits_del_sistema)
+
 
 ##  Definició d’interfícies d’usuari 
 
@@ -27,6 +28,7 @@ La meva interfície per a l'usuari està elaborada al dashboard de Node-RED, una
 <br>
 
 Imatge que mostra la interfície gràfica que ara mateix es troba operativa per al client final:
+
 
 <img src="https://i.imgur.com/P5qI0yc.png" alt="Paris" align="right"> 
 
@@ -38,27 +40,36 @@ Imatge dels nodes que permeten introduir les dades a la base de dades amb l'inte
 
 * Node "Interfaz cliente":
 
-
-[[https://i.imgur.com/AeJguD7.png|500px]]
+<p align="center">
+<img src="https://i.imgur.com/AeJguD7.png">
+</p>
 
 * Funció: Generar un formulari amb diversos camps i poder així donar-li una forma a l'usuari de poder introduir les dades del sensor que vulgui visualitzar a la gràfica corresponent.
 
 
 * Node "Build query":
 
-[[https://i.imgur.com/xjXZzrD.png|500px]]
+<p align="center">
+<img src="https://i.imgur.com/xjXZzrD.png">
+</p>
+
 
 * Funció: Construeix la query per rebre les mesures provinents del sensor escollit per l'usuari, utilitzant les dades que ha introduït en l'anterior formulari.
 
 * Imatge on es mostra el contingut de aquest node:
 
-[[https://i.imgur.com/koHfWnX.png|center]]
+<p align="center">
+<img src="https://i.imgur.com/koHfWnX.png">
+</p>
+
 
 Nodes que construeixen la gràfica incrustada de Grafana:
 
-[[https://i.imgur.com/bu1NIaU.png|500px]]
+<p align="center">
+<img src="https://i.imgur.com/bu1NIaU.png">
+</p>
 
-[https://flows.nodered.org/flow/8e96b8630c4edc866aa0459354033c9b Pàgina font d'on he tret aquests nodes]
+[Pàgina on he trobat aquests nodes](https://flows.nodered.org/flow/8e96b8630c4edc866aa0459354033c9b)
 
 ## Especificació del pla de proves 
 
@@ -69,7 +80,7 @@ Nodes que construeixen la gràfica incrustada de Grafana:
 </p>
 
 
-El camp sense emplenar es posa de color vermell indicant que es requereix un valor abans de poder enviar aquesta informació al següent node del sistema.
+<p align="center"> El camp sense emplenar es posa de color vermell indicant que es requereix un valor abans de poder enviar aquesta informació al següent node del sistema.</p>
 
 
 
