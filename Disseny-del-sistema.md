@@ -1,7 +1,6 @@
 | Taula de continguts     |
 | ------------------ |
 [3.1 Arquitectura del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#arquitectura-del-sistema)
-| [3.2 Revisió de casos d’ús](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#revisi%C3%B3-de-casos-d%C3%BAs)
 | [3.3 Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#persist%C3%A8ncia-de-dades-xml--an%C3%A0lisi-i-disseny-de-bases-de-dades--orm)
 
 
@@ -15,12 +14,6 @@
 
 <p align="center">
   <img width="500" height="375" src="https://sentilo.readthedocs.io/en/latest/_images/arch1.jpg">
-</p>
-
-* Arquitectura Influx-DB:
-
-<p align="center">
-  <img width="500" height="375" src="https://docs.openstack.org/developer/performance-docs/_images/influxdb-relay.png">
 </p>
 
 * La arquitectura del meu projecte:
@@ -37,3 +30,17 @@ Preguntar al Binefa si hace falta.
 ### Identificació de subsistemes 
 
 No considero que el meu projecte posseeixi cap subsistema, o almenys jo no identificar-correctament com per poder documentar-ho en aquesta secció de la documentació. Potser per la meva falta de coneixement o realment el meu projecte no posseeix subsistemes declarats com a tals.
+
+## Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM
+
+* **Tipus de BD utilitzada per aquest projecte:** InfluxDB
+
+* **Raons:** Perquè permet tenir flexibilitat a l'hora d'emmagatzemar dades dels diferents sensors que provenen de la plataforma Sentilo. És una base de dades fàcilment modificable i em permet tenir un accés ràpid a ella per poder ser modificada en qualsevol moment. A més, és una BD que és compatible amb la resta de components, especialment amb Grafana, que és l'eina de visualització que utilitzo en aquest projecte per veure les dades del sensor.
+
+* **Arquitectura de aquest sistema BD:**
+
+<p align="center">
+  <img width="500" height="422" src="https://docs.openstack.org/developer/performance-docs/_images/influxdb-relay.png">
+</p>
+
+
