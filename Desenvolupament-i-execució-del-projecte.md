@@ -5,8 +5,9 @@
 | [4.3 Documentació tècnica del programari](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Desenvolupament-i-execuci%C3%B3-del-projecte#documentaci%C3%B3-t%C3%A8cnica-del-programari)
 
 ##  Planificació de les activitats de desenvolupament i integració de sistema 
-Mover Gantt aquí. 
-
+<p align ="center">
+<img src="https://i.imgur.com/4ve4DEe.png" alt="Gantt" width="600" height="450"> 
+</p>
 ## Desenvolupament 
 * En aquest vídeo explico el meu projecte de manera extensa, amb tots els seus components i funcionalitats:
 
