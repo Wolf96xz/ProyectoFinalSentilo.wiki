@@ -37,15 +37,3 @@ Preguntar al Binefa si hace falta.
 ### Identificació de subsistemes 
 
 No considero que el meu projecte posseeixi cap subsistema, o almenys jo no identificar-correctament com per poder documentar-ho en aquesta secció de la documentació. Potser per la meva falta de coneixement o realment el meu projecte no posseeix subsistemes declarats com a tals.
-
-## Revisió de casos d’ús 
-
-### Revisió dels subsistemes segons els casos d’ús
-
-###  Elecció d’alternatives de components i llicències més adequades
- 
-###  Especificacions de desenvolupament i proves 
-
-###  Requisits d’implantació 
-
-##  Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM 
