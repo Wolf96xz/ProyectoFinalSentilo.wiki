@@ -1,8 +1,8 @@
 | Taula de continguts     |
 | ------------------ |
-[4.1 Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#arquitectura-del-sistema)
-| [4.2 Desenvolupament](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#revisi%C3%B3-de-casos-d%C3%BAs)
-| [4.3 Documentació tècnica del programari](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#persist%C3%A8ncia-de-dades-xml--an%C3%A0lisi-i-disseny-de-bases-de-dades--orm)
+[4.1 Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Desenvolupament-i-execuci%C3%B3-del-projecte#planificaci%C3%B3-de-les-activitats-de-desenvolupament-i-integraci%C3%B3-de-sistema)
+| [4.2 Desenvolupament](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Desenvolupament-i-execuci%C3%B3-del-projecte#desenvolupament)
+| [4.3 Documentació tècnica del programari](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Desenvolupament-i-execuci%C3%B3-del-projecte#documentaci%C3%B3-t%C3%A8cnica-del-programari)
 
 ##  Planificació de les activitats de desenvolupament i integració de sistema 
 Mover Gantt aquí. 
