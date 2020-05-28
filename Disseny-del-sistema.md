@@ -29,9 +29,14 @@
   <img width="575" height="388" src="https://i.imgur.com/luEUW3i.png">
 </p>
 
+**Explicació:** Aquest diagrama mostra com funciona el nucli del meu projecte i com es mouen les dades a través de les diferents aplicacions que he utilitzat per al seu desenvolupament, explicades en punts anteriors d'aquesta wiki. Posteriorment, aquest esquema s'aniria millorant a mesura que el projecte vagi evolucionant, no és ni de bon tros una arquitectura definitiva. Però com a base, penso que aquesta bé i em serveix per poder explicar el meu projecte amb més precisió.
+
 ### Especificació d’estàndards, normes de disseny i construcció 
+Preguntar al Binefa si hace falta.
 
 ### Identificació de subsistemes 
+
+No considero que el meu projecte posseeixi cap subsistema, o almenys jo no identificar-correctament com per poder documentar-ho en aquesta secció de la documentació. Potser per la meva falta de coneixement o realment el meu projecte no posseeix subsistemes declarats com a tals.
 
 ## Revisió de casos d’ús 
 
