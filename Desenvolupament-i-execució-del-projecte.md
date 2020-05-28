@@ -8,7 +8,7 @@ Mover Gantt aquí.
 
 <p align = "center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=PGzliQDDEBI
-" target="_parent"><img src="http://img.youtube.com/vi/PGzliQDDEBI/0.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/PGzliQDDEBI/0.jpg" 
 alt="Hola" width="300" height="200" border="10" /></a>
 </p>
 
