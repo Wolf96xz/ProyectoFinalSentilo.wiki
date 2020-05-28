@@ -43,4 +43,13 @@ No considero que el meu projecte posseeixi cap subsistema, o almenys jo no ident
   <img width="500" height="422" src="https://docs.openstack.org/developer/performance-docs/_images/influxdb-relay.png">
 </p>
 
+* **Mostra d'una de les taules de la BD que faig servir al meu projecte:**
+<p align="center">
+
+  <img src="https://i.imgur.com/ER8HGV2.png">
+
+</p>
+
+
+
 
