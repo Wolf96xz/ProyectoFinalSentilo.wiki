@@ -2,7 +2,6 @@
 | ------------------ |
 [5.1 Formació ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Implantaci%C3%B3#formaci%C3%B3)
 | [5.2 Implantació del sistema i proves](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Implantaci%C3%B3#implantaci%C3%B3-del-sistema-i-proves)
-| [5.3 Nivell de serveis](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Implantaci%C3%B3#nivell-de-serveis)
 | [5.4 Aceptació del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Implantaci%C3%B3#aceptaci%C3%B3-del-sistema)
 
 
@@ -22,7 +21,6 @@
 
 * Les proves que s'haurien de realitzar per assegurar l'estabilitat d'aquest sistema serien en cada un dels components que el conformen: Node-xarxa, Grafana, InfluxDB i Sentilo. Sobretot els tres primers perquè són els que més manteniment i configuracions requereixen, ja que es dóna per fet que el Sentilo de què es va a recollir les dades ja està prèviament configurat.
 
-##  Nivell de serveis 
 
 ##  Aceptació del sistema
 
