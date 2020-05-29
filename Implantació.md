@@ -26,3 +26,7 @@
 
 ##  Aceptació del sistema
 
+* El grau d'acceptació d'aquest sistema pot variar en funció del que el client pugui requerir a l'hora d'implementar-lo. No és el mateix que un ajuntament vulgui monitorar 10 sensors, que una empresa privada necessiti controlar 50 sensors repartits per tota la comunitat autònoma.
+
+* Factors com aquest determinaran si aquest projecte necessita unes millores abans que d'altres, millores relacionades amb un augment de capacitat en la BD o un millor flux de dades de la plataforma Sentilo a través dels nodes de node-xarxa. Tot està determinat pel context en què es vulgui emprar aquesta eina encara en desenvolupament.
+
