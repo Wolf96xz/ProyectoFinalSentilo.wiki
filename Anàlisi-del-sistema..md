@@ -1,7 +1,6 @@
 | Taula de continguts     |
 | ------------------ |
 [2.1 Definició del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#definici%C3%B3-del-sistema)
-| [2.2 Establiment de requisits](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#establiment-de-requisits)
 | [2.3 Definició d’interfícies d’usuari](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#definici%C3%B3-dinterf%C3%ADcies-dusuari)
 | [2.4 Especificació del pla de proves](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/An%C3%A0lisi-del-sistema.#especificaci%C3%B3-del-pla-de-proves)
 
@@ -13,12 +12,6 @@ El sistema es compon de quatre components per a poder funcionar:
   - Sentilo
   - InfluxDB
 
-
-##  Establiment de requisits  
-
-Aquests requisits ja estan coberts en el punt 1.3 d'estudi de viabilitat d'acord amb el que el client podria requerir.
-
-[Requisits](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Estudi-de-viabilitat#Definici_dels_requisits_del_sistema)
 
 
 ##  Definició d’interfícies d’usuari 
