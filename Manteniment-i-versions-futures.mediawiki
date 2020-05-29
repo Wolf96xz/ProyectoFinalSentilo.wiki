@@ -1,7 +1,0 @@
-__TOC__
-
-== Manteniment ==
-Sugerencias de mantenimiento y mejora de lo ya existente. 
-
-== Versions futures == 
-Posibles versiones actualizadas que mejoren la base de este proyecto. 
