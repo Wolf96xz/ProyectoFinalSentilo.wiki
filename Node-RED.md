@@ -130,21 +130,6 @@
 </p>
 
 
-* Node InfluxDB:
-
-
-<p align="center">
-  <img src="https://i.imgur.com/wXg8SlV.png">
-</p>
-
-**Funció:** Aquest node de què s'encarrega és d'introduir en una taula d'una base de dades InfluxDB tots aquests valors que retorna el node anterior. En aquest cas he creat quatre nodes d'aquest tipus per a cada un dels sensors amb els quals he decidit treballar per comprovar el funcionament d'aquesta aplicació. En l'apartat que realitzaré sobre InfluxDB donaré més detalls sobre aquest emmagatzematge de dades.
-
-**Contingut del node**:
-
-<p align="center">
-  <img src="https://i.imgur.com/3Dv153h.png">
-</p>
-
 ## Conclusió
 
 Amb aquests nodes he aconseguit emmagatzemar els valors dels sensors de la plataforma Sentilo correctament en les bases de dades corresponents i visualitzar-les amb Grafana. En el futur, tot aquest sistema es podria optimitzar i alleugerir per a una major funcionalitat, tenint en compte l'allotjament d'aquest servei a una unitat en el núvol i altres millores que aniré implementant amb el pas el temps.
