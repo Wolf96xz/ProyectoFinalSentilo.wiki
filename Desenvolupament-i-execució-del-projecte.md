@@ -22,4 +22,11 @@ alt="Hola" width="300" height="200" border="10" /></a>
 
 
 ## Documentació tècnica del programari 
-A ver de donde saco documentacion. 
+
+* [Node-red](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Node-RED)
+* [InfluxDB](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/InfluxDB)
+* [Grafana](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Grafana)
+* [Sentilo](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Sentilo)
+
+
+
