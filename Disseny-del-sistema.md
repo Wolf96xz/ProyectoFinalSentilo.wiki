@@ -1,6 +1,7 @@
 | Taula de continguts     |
 | ------------------ |
 [3.1 Arquitectura del sistema ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#arquitectura-del-sistema)
+[3.2 Revisió de casos d'ús ](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#arquitectura-del-sistema)
 | [3.3 Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM](https://github.com/Wolf96xz/ProyectoFinalSentilo/wiki/Disseny-del-sistema#persist%C3%A8ncia-de-dades-xml--an%C3%A0lisi-i-disseny-de-bases-de-dades--orm)
 
 
@@ -23,6 +24,17 @@
 </p>
 
 **Explicació:** Aquest diagrama mostra com funciona el nucli del meu projecte i com es mouen les dades a través de les diferents aplicacions que he utilitzat per al seu desenvolupament, explicades en punts anteriors d'aquesta wiki. Posteriorment, aquest esquema s'aniria millorant a mesura que el projecte vagi evolucionant, no és ni de bon tros una arquitectura definitiva. Però com a base, penso que aquesta bé i em serveix per poder explicar el meu projecte amb més precisió.
+
+## Revisió de casos d’ús
+
+### Elecció de llicències més adequades.
+
+Aquestes són les llicències que tenen les aplicacions o serveis que he emprat per realitzar el meu projecte final:
+
+* **Node-RED:** Apache License.
+* **Sentilo:** European Union Public Licence (EUPL), GNU Lesser General Public License version 3 (LGPL3).
+* **Grafana:** Apache License.
+* **InfluxDB:** MIT License.
 
 
 ## Persistència de dades: XML / Anàlisi i disseny de bases de dades / ORM
