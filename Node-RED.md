@@ -61,12 +61,11 @@
 **Funció:** Node que el que fa és obtenir la matriu denominada "Observations" que porta amb si el JSON que hem construït en el punt anterior, el qual conté els valors del sensor en qüestió amb el seu "timestamp" i el seu valor numèric. Cosa que em permet fer un pas més per poder introduir aquests valors en una BD que explicaré més endavant.
 
 **Output:**
-
-<img align="left" src="https://i.imgur.com/cAnzP4T.png">
-
-<p align="center">
-<img src="https://i.imgur.com/yEZfCir.png">
+<p align="left">
+<img src="https://i.imgur.com/cAnzP4T.png">
+<img align="right" src="https://i.imgur.com/yEZfCir.png">
 </p>
+
 
 
 * Node "Introducció dades InfluxDB":
@@ -79,10 +78,9 @@
 
 **Output i contingut del node:**
 
-<img align="left" width="500px" height="175px"  src="https://i.imgur.com/UM9AFBv.png">
-
-<p align="center">
-  <img src="https://i.imgur.com/EKw7R9B.png">
+<p align="left">
+<img width="500px" height="175px" src="https://i.imgur.com/UM9AFBv.png">
+<img align="right" src="https://i.imgur.com/EKw7R9B.png">
 </p>
 
 
